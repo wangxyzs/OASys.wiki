@@ -10,7 +10,7 @@ Docker 20.10.0+
 
 ## 下载项目
 ```
-https://github.com/citrucn/OASys.git
+git clone https://github.com/citrucn/OASys.git
 ```
 ***
 ## 部署数据库

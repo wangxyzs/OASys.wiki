@@ -22,8 +22,8 @@ git clone https://github.com/citrucn/OASys.git
 用于服务发现
 ```
 wget https://github.com/alibaba/nacos/releases/download/1.4.1/nacos-server-1.4.1.tar.gz
-tar -zxvf nacos-server-1.4.0.tar.gz
-cd nacos-server-1.4.0/bin
+tar -zxvf nacos-server-1.4.1.tar.gz
+cd nacos/bin
 // Linux启动服务
 sh startup.sh -m standalone
 // Windos启动服务

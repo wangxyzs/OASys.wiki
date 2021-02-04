@@ -21,7 +21,7 @@ git clone https://github.com/citrucn/OASys.git
 ## 部署Nacos
 用于服务发现
 ```
-wget https://github.com/alibaba/nacos/releases/download/1.4.0/nacos-server-1.4.0.tar.gz
+wget https://github.com/alibaba/nacos/releases/download/1.4.1/nacos-server-1.4.1.tar.gz
 tar -zxvf nacos-server-1.4.0.tar.gz
 cd nacos-server-1.4.0/bin
 // Linux启动服务

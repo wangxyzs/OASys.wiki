@@ -137,7 +137,7 @@ canal.instance.enableDruid=false
 canal.instance.filter.regex=oasys\\.file
 canal.instance.filter.black.regex=mysql\\.slave_.*
 ```
-编辑/conf/canal.properties文件，将第92行修改为
+编辑/conf/canal.properties文件，将第99行修改为
 ```
 canal.destinations = oasys
 ```

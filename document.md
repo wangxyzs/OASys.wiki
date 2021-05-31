@@ -21,25 +21,25 @@ git clone https://github.com/citrucn/OASys.git
 ## 部署Nacos
 用于服务发现
 ```
-wget https://github.com/alibaba/nacos/releases/download/1.4.1/nacos-server-1.4.1.tar.gz
-tar -zxvf nacos-server-1.4.1.tar.gz
+wget https://github.com/alibaba/nacos/releases/download/2.0.0/nacos-server-2.0.0.tar.gz
+tar -zxvf nacos-server-2.0.0.tar.gz
 cd nacos/bin
 // Linux启动服务
 sh startup.sh -m standalone
-// Windos启动服务
+// Windows启动服务
 cmd startup.cmd -m standalone
 ```
 ***
 ## 部署Kafka
 用于聊天模块
 ```
-wget https://mirror.bit.edu.cn/apache/kafka/2.6.0/kafka_2.13-2.6.0.tgz
-tar -zxvf kafka_2.13-2.6.0.tgz
-cd kafka_2.13-2.6.0
+wget https://mirrors.tuna.tsinghua.edu.cn/apache/kafka/2.7.1/kafka_2.13-2.7.1.tgz
+tar -zxvf kafka_2.13-2.7.1.tgz
+cd kafka_2.13-2.7.1
 // Linux启动服务
 bin/zookeeper-server-start.sh /config/zookeeper.properties
 bin/kafka-server-start.sh /config/server.properties
-// Windos启动服务
+// Windows启动服务
 bin/windows/zookeeper-server-start.bat /config/zookeeper.properties
 bin/windows/kafka-server-start.bat /config/server.properties
 ```
@@ -71,15 +71,15 @@ docker run -p 6379:6379 --name redis -v /mydata/redis/data:/data -d redis redis-
 ## 部署Elasticsearch
 用于搜索文件
 ```
-docker pull elasticsearch:7.9.3
+docker pull elasticsearch:7.12.1
 docker run -p 9200:9200 -p 9300:9300 --name elasticsearch -e "discovery.type=single-node" -e "cluster.name=elasticsearch" \
 -v /mydata/elasticsearch/plugins:/usr/share/elasticsearch/plugins -v /mydata/elasticsearch/data:/usr/share/elasticsearch/data \
--d elasticsearch:7.9.3
+-d elasticsearch:7.12.1
 ```
 ### 安装中文分词插件
 ```
 docker exec -it elasticsearch /bin/bash
-elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v7.9.3/elasticsearch-analysis-ik-7.9.3.zip
+elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v7.12.1/elasticsearch-analysis-ik-7.12.1.zip
 docker restart elasticsearch
 ```
 ***
@@ -104,9 +104,9 @@ FLUSH PRIVILEGES;
 ```
 ### 部署Canal Server
 ```
-wget https://github.com/alibaba/canal/releases/download/canal-1.1.5-alpha-2/canal.deployer-1.1.5-SNAPSHOT.tar.gz
-tar -zxvf canal.deployer-1.1.5-SNAPSHOT.tar.gz
-cd canal.deployer-1.1.5-SNAPSHOT
+wget https://github.com/alibaba/canal/releases/download/canal-1.1.5/canal.deployer-1.1.5.tar.gz
+tar -zxvf canal.deployer-1.1.5.tar.gz
+cd canal.deployer-1.1.5
 ```
 在 /conf/oasys目录下创建并编辑instance.properties文件，内容为
 ```
@@ -150,9 +150,9 @@ bin/startup.bat
 ```
 ### 部署Canal Adapter
 ```
-wget https://github.com/alibaba/canal/releases/download/canal-1.1.5-alpha-2/canal.adapter-1.1.5-SNAPSHOT.tar.gz
-tar -zxvf canal.adapter-1.1.5-SNAPSHOT.tar.gz
-cd canal.adapter-1.1.5-SNAPSHOT.tar.gz
+wget https://github.com/alibaba/canal/releases/download/canal-1.1.5/canal.adapter-1.1.5.tar.gz
+tar -zxvf canal.adapter-1.1.5.tar.gz
+cd canal.adapter-1.1.5
 ```
 修改/conf/application.yml文件为
 ```

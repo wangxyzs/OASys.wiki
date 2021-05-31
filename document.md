@@ -21,8 +21,8 @@ git clone https://github.com/citrucn/OASys.git
 ## 部署Nacos
 用于服务发现
 ```
-wget https://github.com/alibaba/nacos/releases/download/2.0.0/nacos-server-2.0.0.tar.gz
-tar -zxvf nacos-server-2.0.0.tar.gz
+wget https://github.com/alibaba/nacos/releases/download/2.0.1/nacos-server-2.0.1.tar.gz
+tar -zxvf nacos-server-2.0.1.tar.gz
 cd nacos/bin
 // Linux启动服务
 sh startup.sh -m standalone
@@ -33,15 +33,15 @@ cmd startup.cmd -m standalone
 ## 部署Kafka
 用于聊天模块
 ```
-wget https://mirrors.tuna.tsinghua.edu.cn/apache/kafka/2.7.1/kafka_2.13-2.7.1.tgz
-tar -zxvf kafka_2.13-2.7.1.tgz
-cd kafka_2.13-2.7.1
+wget https://mirrors.tuna.tsinghua.edu.cn/apache/kafka/2.8.0/kafka_2.13-2.8.0.tgz
+tar -zxvf kafka_2.13-2.8.0.tgz
+cd kafka_2.13-2.8.0
 // Linux启动服务
-bin/zookeeper-server-start.sh /config/zookeeper.properties
-bin/kafka-server-start.sh /config/server.properties
+sh bin/zookeeper-server-start.sh /config/zookeeper.properties
+sh bin/kafka-server-start.sh /config/server.properties
 // Windows启动服务
-bin/windows/zookeeper-server-start.bat /config/zookeeper.properties
-bin/windows/kafka-server-start.bat /config/server.properties
+cmd bin/windows/zookeeper-server-start.bat /config/zookeeper.properties
+cmd bin/windows/kafka-server-start.bat /config/server.properties
 ```
 ***
 ## 部署MongoDB

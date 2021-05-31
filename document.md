@@ -23,11 +23,11 @@ git clone https://github.com/citrucn/OASys.git
 ```
 wget https://github.com/alibaba/nacos/releases/download/2.0.1/nacos-server-2.0.1.tar.gz
 tar -zxvf nacos-server-2.0.1.tar.gz
-cd nacos/bin
+cd nacos
 // Linux启动服务
-sh startup.sh -m standalone
+./bin/startup.sh -m standalone
 // Windows启动服务
-cmd startup.cmd -m standalone
+./bin/startup.cmd -m standalone
 ```
 ***
 ## 部署Kafka
@@ -37,11 +37,11 @@ wget https://mirrors.tuna.tsinghua.edu.cn/apache/kafka/2.8.0/kafka_2.13-2.8.0.tg
 tar -zxvf kafka_2.13-2.8.0.tgz
 cd kafka_2.13-2.8.0
 // Linux启动服务
-sh bin/zookeeper-server-start.sh /config/zookeeper.properties
-sh bin/kafka-server-start.sh /config/server.properties
+./bin/zookeeper-server-start.sh /config/zookeeper.properties
+./bin/kafka-server-start.sh /config/server.properties
 // Windows启动服务
-cmd bin/windows/zookeeper-server-start.bat /config/zookeeper.properties
-cmd bin/windows/kafka-server-start.bat /config/server.properties
+./bin/windows/zookeeper-server-start.bat /config/zookeeper.properties
+./bin/windows/kafka-server-start.bat /config/server.properties
 ```
 ***
 ## 部署MongoDB
@@ -144,9 +144,9 @@ canal.destinations = oasys
 运行
 ```
 // Linux启动服务
-bin/startup.sh
+./bin/startup.sh
 // Windos启动服务
-bin/startup.bat
+./bin/startup.bat
 ```
 ### 部署Canal Adapter
 ```
@@ -216,9 +216,9 @@ esMapping:
 运行
 ```
 // Linux启动服务
-bin/startup.sh
+./bin/startup.sh
 // Windos启动服务
-bin/startup.bat
+./bin/startup.bat
 ```
 ### 全量同步
 ```

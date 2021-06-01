@@ -71,15 +71,15 @@ docker run -p 6379:6379 --name redis -v /mydata/redis/data:/data -d redis redis-
 ## 部署Elasticsearch
 用于搜索文件
 ```
-docker pull elasticsearch:7.12.1
+docker pull elasticsearch:7.9.3
 docker run -p 9200:9200 -p 9300:9300 --name elasticsearch -e "discovery.type=single-node" -e "cluster.name=elasticsearch" \
 -v /mydata/elasticsearch/plugins:/usr/share/elasticsearch/plugins -v /mydata/elasticsearch/data:/usr/share/elasticsearch/data \
--d elasticsearch:7.12.1
+-d elasticsearch:7.9.3
 ```
 ### 安装中文分词插件
 ```
 docker exec -it elasticsearch /bin/bash
-elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v7.12.1/elasticsearch-analysis-ik-7.12.1.zip
+elasticsearch-plugin install https://github.com/medcl/elasticsearch-analysis-ik/releases/download/v7.9.3/elasticsearch-analysis-ik-7.9.3.zip
 docker restart elasticsearch
 ```
 ***

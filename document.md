@@ -16,7 +16,7 @@ git clone https://github.com/citrucn/OASys.git
 ## 部署数据库
 安装MySQL8，创建新数据库：oasys，导入SQL文件：oasys.sql
 
-修改oasys-attendance、oasys-announcement、oasys-file、oasys-user模块application.yml中的数据库信息
+修改oasys-attendance、oasys-announcement、oasys-file、oasys-user模块application.yml中的数据库配置
 ***
 ## 部署Nacos
 用于服务发现
@@ -122,12 +122,6 @@ canal.instance.tsdb.enable=true
 #canal.instance.tsdb.url=jdbc:mysql://127.0.0.1:3306/canal_tsdb
 #canal.instance.tsdb.dbUsername=canal
 #canal.instance.tsdb.dbPassword=canal
-
-#canal.instance.standby.address =
-#canal.instance.standby.journal.name =
-#canal.instance.standby.position =
-#canal.instance.standby.timestamp =
-#canal.instance.standby.gtid=
 
 canal.instance.dbUsername=canal
 canal.instance.dbPassword=canal

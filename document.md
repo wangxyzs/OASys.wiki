@@ -214,6 +214,10 @@ esMapping:
 // Windos启动服务
 ./bin/startup.bat
 ```
+启动时如果出现 Config dir not found，将startup.bat的第4行修改为
+```
+set CLASSPATH=%CLASSPATH%;%conf_dir%\..\lib\*
+```
 ### 全量同步
 ```
 curl http://127.0.0.1:8081/etl/es7/oasys_file.yml -X POST

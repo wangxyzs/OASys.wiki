@@ -37,11 +37,11 @@ wget https://mirrors.tuna.tsinghua.edu.cn/apache/kafka/2.8.0/kafka_2.13-2.8.0.tg
 tar -zxvf kafka_2.13-2.8.0.tgz
 cd kafka_2.13-2.8.0
 // Linux启动服务
-./bin/zookeeper-server-start.sh /config/zookeeper.properties
-./bin/kafka-server-start.sh /config/server.properties
+./bin/zookeeper-server-start.sh ./config/zookeeper.properties
+./bin/kafka-server-start.sh ./config/server.properties
 // Windows启动服务
-./bin/windows/zookeeper-server-start.bat /config/zookeeper.properties
-./bin/windows/kafka-server-start.bat /config/server.properties
+./bin/windows/zookeeper-server-start.bat ./config/zookeeper.properties
+./bin/windows/kafka-server-start.bat ./config/server.properties
 ```
 ***
 ## 部署MongoDB
